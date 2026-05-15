@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# 05/02/2017 15:302
+# 05/02/2026 15:302
 lookup.html
 /js/LookUp_AppStatus.js
 /js/LookUp_EventHandler.js
@@ -10,6 +10,7 @@ lookup.html
 /css/lookUp_generic.css
 /css/lookUp_styles.css
 /data/json/cataleg_up.json
+/data/json/Catalan.json
 /img/loading.gif
 
 NETWORK:
