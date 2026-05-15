@@ -1,7 +1,7 @@
 {
     "display_lengths"   :   [[10, 25, 50, -1], [10, 25, 50, "All"]],
     "cataleg_file"      :   "./data/json/cataleg_up.json",
-    "table_lang_url"    :   "/LookUp/data/json/Catalan.json",
+    "table_lang_url"    :   "./data/json/Catalan.json",
     "columnas_ocultas"  :    [
                                 {
                                     "targets" : [ 4 ],
