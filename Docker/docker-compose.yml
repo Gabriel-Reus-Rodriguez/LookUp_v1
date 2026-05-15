@@ -1,9 +1,10 @@
-version: 1.0
+version: "1.0"
 services:
   web:
-    image: lookup
+    image: nginx:latest
     volumes:
-    - $PWD:/tmp
+    - ../web/:/usr/share/nginx/html/LookUp/
+    - ../data/json:/usr/share/nginx/html/LookUp/data/json
     ports: 
     - "80:80"
 
